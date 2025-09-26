@@ -1,0 +1,36 @@
+name: quizmobile
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0' # Menggunakan rentang versi yang lebih aman untuk SDK
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# The following section is specific to Flutter packages.
+flutter:
+  # Pastikan uses-material-design berada di bawah 'flutter:' dan di-indentasi 2 spasi.
+  uses-material-design: true
+
+  # Asset Section untuk foto profil Anda.
+  assets:
+    # Jalur aset harus di-indentasi 4 spasi dari 'flutter:'.
+    - assets/user_photo.jpg
+
+  # Baris di bawah ini dan baris 'uses-material-design: true' yang duplikat telah dihapus.
