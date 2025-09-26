@@ -16,7 +16,7 @@ class ProfilePage extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Center(
           child: Card(
-            // <--- SATU CARD TUNGGAL UNTUK SEMUA INFORMASI
+            // <--- SATU CARD
             elevation: 8,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(16),
@@ -28,10 +28,9 @@ class ProfilePage extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   // --- FOTO ---
-                  // Foto akan dipotong menjadi lingkaran sempurna
+            
                   CircleAvatar(
-                    radius: 75, // Radius sedikit ditingkatkan (dari 70)
-                    // Gunakan AssetImage pada properti backgroundImage
+                    radius: 75, 
                     backgroundImage: const AssetImage('assets/user_photo.jpg'),
                     backgroundColor: Colors.blue.shade100,
                   ),
@@ -51,13 +50,13 @@ class ProfilePage extends StatelessWidget {
                   ),
 
                   // --- DATA DIRI DALAM SATU CARD ---
-                  const InfoRow(title: "Nama", value: "Hanif"),
-                  const InfoRow(title: "NIM", value: "12345678"),
+                  const InfoRow(title: "Nama", value: "Hanif Afifudin"),
+                  const InfoRow(title: "NIM", value: "124230009"),
                   const InfoRow(
                     title: "Tempat, Tgl Lahir",
-                    value: "Jogja, 26-05-2004",
+                    value: "Jogja, 03-Mei-2004",
                   ),
-                  const InfoRow(title: "Hobi", value: "Fotografi, Coding"),
+                  const InfoRow(title: "Hobi", value: "Fotografi, Desain"),
                 ],
               ),
             ),
@@ -83,7 +82,7 @@ class InfoRow extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(
-            width: 140, // Lebar judul untuk alignment yang rapi
+            width: 140, 
             child: Text(
               "$title:",
               style: const TextStyle(

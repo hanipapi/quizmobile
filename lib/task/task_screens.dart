@@ -88,8 +88,7 @@ class _PiramidaPageState extends State<PiramidaPage> {
   final TextEditingController _sisiController = TextEditingController();
   final TextEditingController _tinggiController = TextEditingController();
   double _volume = 0.0;
-  double _kelilingAlas = 0.0; // Diubah nama variabel agar lebih jelas
-
+  double _kelilingAlas = 0.0; 
   void hitung() {
     // Parsing input
     double sisi = double.tryParse(_sisiController.text) ?? 0.0;
@@ -141,8 +140,8 @@ class _PiramidaPageState extends State<PiramidaPage> {
             ),
             const SizedBox(height: 24),
             ElevatedButton(
-              onPressed: hitung, // Hitung hanya dipanggil saat tombol diklik
-              child: const Text("Hitung"), // Ganti teks kembali ke "Hitung"
+              onPressed: hitung, 
+              child: const Text("Hitung"), 
               style: ElevatedButton.styleFrom(
                 padding: const EdgeInsets.symmetric(
                   horizontal: 40,
@@ -266,7 +265,7 @@ class _KonversiWaktuPageState extends State<KonversiWaktuPage> {
             const SizedBox(height: 24),
             ElevatedButton(
               onPressed:
-                  konversi, // Konversi hanya dipanggil saat tombol diklik
+                  konversi,
               child: const Text("Konversi"),
               style: ElevatedButton.styleFrom(
                 padding: const EdgeInsets.symmetric(
@@ -376,7 +375,7 @@ class _CekHariPageState extends State<CekHariPage> {
               decoration: const InputDecoration(
                 labelText: "Masukkan nomor hari (1-7)",
               ),
-              // onChanged dihapus
+              
               inputFormatters: [
                 FilteringTextInputFormatter.digitsOnly,
                 LengthLimitingTextInputFormatter(1),
@@ -384,7 +383,7 @@ class _CekHariPageState extends State<CekHariPage> {
             ),
             const SizedBox(height: 24),
             ElevatedButton(
-              onPressed: cekHari, // Cek hanya dipanggil saat tombol diklik
+              onPressed: cekHari, 
               child: const Text("Cek"),
               style: ElevatedButton.styleFrom(
                 padding: const EdgeInsets.symmetric(
